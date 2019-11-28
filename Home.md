@@ -18,11 +18,17 @@ Karl Soosalu, Mikk Viigand, Liisa Haabpiht
  
 Milline on tiimisisene tööjaotus?
  
-Karl - 
+Karl - Teenused ja meist vaheleht
  
-Mikk -
+Mikk - Treeningud vaheleht
  
-Liisa - 
+Liisa - Esileht, menüü, project management
  
-Millised raskused esinesid? Mida õppisite?
+Millised raskused esinesid?
+Alguses oli natukene keeruline leida huvitavat ja sobivat teemat, millest veebilehe tegemine oleks kõigile tiimi liikmetele põnevust pakkunud. Kui teema sai valitud hakkasid kõik oma osa tegema, kuid nende osade kokku sobitamine osutus lõpus oodatust keerulisemaks, kuna mõni osa oli kajastatud mitmes kohas.
 
+Mida õppisite?
+Õppisime, et edaspidi oleks suuremate projektide korral mõistlik saada kohe alguses kokku ning peamistes punktides kokku leppida. Samuti omandasime põhilised veebilehe loomise oskused.
+
+
+![Teamwork](http://www.quoteambition.com/wp-content/uploads/2017/04/teamwork-quotes-champion.png)
