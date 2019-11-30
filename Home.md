@@ -1,6 +1,6 @@
 # Mis on selle lehe eesmärk?
 Tegime veebilehe ettevõttele FysioCentrum OÜ, mis hetkel kasutab Wordpressi abil loodud kodulehte. 
-Tegime ettevõttele one-pager kodulehe, mis koosneb järgmistest osadest:
+Tegime ettevõttele kodulehe, mis koosneb järgmistest osadest:
 esileht
 teenuste loetelu (füsioteraapia, massaaž, nõelravi, teipimine)
 treeningute leht (kalender + kirjeldused)
