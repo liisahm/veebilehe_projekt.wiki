@@ -26,9 +26,9 @@ Liisa - Esileht, menüü, project management
  
 Millised raskused esinesid?
 Alguses oli natukene keeruline leida huvitavat ja sobivat teemat, millest veebilehe tegemine oleks kõigile tiimi liikmetele põnevust pakkunud. Kui teema sai valitud hakkasid kõik oma osa tegema, kuid nende osade kokku sobitamine osutus lõpus oodatust keerulisemaks, kuna mõni osa oli kajastatud mitmes kohas.
-
+Keeruliseks osutusid ka pealtnäha mõned kergemad ülesanded, kui nende peale kulus arvestatust palju rohkem aega. Näiteks kalendri loomiseks kasutatud internetist leitud javascripti pidi veel ka ise muutma, et kalender sobival kujul oleks. Efektiivsemalt saaks kasutada ka GitHubi, kuna juhtusid mõned korrad, kui mitmekesi muudeti samu asju ning uuenduste pushimisel tekkisid probleemid.
 Mida õppisite?
-Õppisime, et edaspidi oleks suuremate projektide korral mõistlik saada kohe alguses kokku ning peamistes punktides kokku leppida. Samuti omandasime põhilised veebilehe loomise oskused.
+Õppisime, et edaspidi oleks suuremate projektide korral mõistlik saada kohe alguses kokku ning peamistes punktides kokku leppida. Samuti omandasime põhilised veebilehe loomise oskused. 
 
 
 ![Teamwork](http://www.quoteambition.com/wp-content/uploads/2017/04/teamwork-quotes-champion.png)
